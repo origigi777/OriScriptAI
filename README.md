@@ -163,9 +163,3 @@ QA findings are heuristic, not a guarantee of correct logic or a substitute for 
 - `docs/images/` — English-language illustrative UI examples.
 
 To build an installation package, ZIP the contents of `extension/` (not the directory itself). No external JavaScript build step is required.
-
-## Status and compatibility
-
-Version 2.5.5 is based on 2.5.1. The original release passed 22 local mock-based regression tests. The publication copy changes only the internal HTTP allowlist in the runtime source. Syntax, the allowlist behavior, and archive contents were checked separately. Actual reload cancellation, data preview and installation still need verification against a live Qlik Sense server.
-
-OriScript AI is an independent project and is not affiliated with or endorsed by Qlik.
