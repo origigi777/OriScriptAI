@@ -1,0 +1,8 @@
+{
+  "name": "OriScript AI",
+  "description": "Independent AI-assisted load script editor",
+  "type": "visualization",
+  "version": "2.5.5",
+  "author": "Ori",
+  "icon": "code"
+}

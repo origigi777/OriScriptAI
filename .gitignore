@@ -1,0 +1,12 @@
+# Local deployment and sensitive working files
+.env
+.env.*
+*.local
+*.local.*
+*.qvs
+*.qvf
+*.qvd
+*.log
+.DS_Store
+node_modules/
+private/
